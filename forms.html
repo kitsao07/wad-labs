@@ -1,0 +1,71 @@
+<!Doctype html>
+<html>
+    <head>
+        <meta charset = "UTF-8">
+        <title>HTML Forms 101</title>
+    </head>
+    <body>
+        <section id = "simple form">
+            <h2>Simple Form</h2>
+            <!--Form - receiving user input-->
+            <form>
+                <!--input text-->
+                <label>Username</label>
+                <input type = "text" name = "username">
+
+                <!--textarea-->
+                <label>Opinion</label>
+                <textarea name = "option">
+                </textarea>
+
+                <!--submit input(button)-->
+                <input type = "submit" value="Submit form">
+            </form>
+        </section>
+        <section id = "Registration">
+        <h2>Registration form</h2>
+        <form id = "reg- form" name ="reg-form" method="get" action="post.php">
+            <div class="Form group">
+                <label id = "fname">First Name</label>
+                <input type = "text" name="fname" id="fname">
+            </div>
+            <div class="Form group">
+                <label id = "lname">Last Name</label>
+                <input type = "text" name="lname" id="lname">
+            </div>
+            <div class="Form group">
+                <label id = "email">email</label>
+                <input type = "email" name="email" id="email">
+            </div>
+            <div class="Form group">
+                <label id = "National ID">National ID</label>
+                <input type = "number" name="National ID" id="National ID">
+            </div>
+            <div class="Form group">
+                <label id = "Gender">Gender</label>
+                <input type = "radio" name="Gender" value="0">Male  
+                <br><input type="radio" name="Gender" value="1">Female 
+            </div>
+            <div class="Form group">
+                <label id = "age">Age</label>
+                <input type = "radio" name="age" value="0">Under 18  
+                <br><input type="radio" name="age" value="1">18 and Above 
+            </div>
+            <div class="Form group">
+                <label id = "Participant-type">Participant-type</label>
+                <input type = "radio" name="participant-type" value="0">Spectator  
+                <br><input type="radio" name="participant-type" value="1">Racer
+            </div>
+            <div class="Form group">
+                <label id = "snacks">Post raace snacks</label>
+                <input type = "checkbox" name="snacks[]" value="Watermelon">Watermelon  
+                <br><input type="checkbox" name="snacks[]" value="banana">Banana
+            </div>
+            <div class="Form group">
+                <input type = "submit" name="submit" value="Submit">  
+                <input type="reset" name="submit" value="Clear">
+            </div>
+        </form>  
+        </section>
+    </body>
+</html>
