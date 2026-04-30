@@ -5,10 +5,10 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "type": "msedge",
+            "type": "firefox",
             "request": "launch",
-            "name": "Open index.html",
-            "file": "c:\\Users\\itsju\\.vscode\\wad-labs-2026-kitsao07-3\\index.html"
+            "name": "Open table.html",
+            "file": "c:\\Users\\itsju\\.vscode\\wad-labs-2026-kitsao07-3\\mycv.html"
         }
     ]
 }
