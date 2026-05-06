@@ -8,7 +8,7 @@
             "type": "firefox",
             "request": "launch",
             "name": "Open table.html",
-            "file": "c:\\Users\\itsju\\.vscode\\wad-labs-2026-kitsao07-3\\mycv.html"
+            "file": "c:\\Users\\itsju\\.vscode\\wad-labs-2026-kitsao07-3\\forms.html"
         }
     ]
 }
