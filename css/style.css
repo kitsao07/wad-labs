@@ -1,8 +1,6 @@
-/* ============================================================
+/* 
    GTA VI FAN PAGE COLOR SYSTEM
-   Inspired by the official GTA VI visual style
-   ============================================================ 
-  
+   Inspired by the official GTA VI visual style  
    CSS Colors
     - named e.g. blue, green (limited)
     - hex - use hexadecimal values (0-9A-F) e.g. #RRGGBB #FFFFFF(white), #000000(black) - (Most common in web design)
@@ -17,9 +15,7 @@ Variables defined here become available everywhere in the stylesheet.
 */
 :root {
 
-    /* ===============================
-       BACKGROUND COLORS
-       =============================== */
+    /*BACKGROUND COLORS*/
 
     /* Deep night blue */
     --col-bg-deep: #08131f;
@@ -30,9 +26,7 @@ Variables defined here become available everywhere in the stylesheet.
     /* Transparent glass effect */
     --col-bg-light: rgba(16, 32, 48, 0.82);
 
-    /* ===============================
-       PRIMARY ACCENT COLORS
-       =============================== */
+    /* PRIMARY ACCENT COLORS */
 
     /* Neon cyan */
     --col-cyan: #00d5d8;
@@ -52,9 +46,7 @@ Variables defined here become available everywhere in the stylesheet.
     /* Warm amber */
     --col-amber: #ffc46b;
 
-    /* ===============================
-       TEXT COLORS
-       =============================== */
+    /* TEXT COLORS */
 
     /* Main light text */
     --col-cream: #fff8f2;
@@ -115,6 +107,8 @@ header h1{
    margin-bottom: 0;
    margin-top: 0;
    margin-right: 0;
+
+   font-weight: normal;
 }
 /*
 direct child selector
@@ -236,7 +230,7 @@ main li{
 }
 
 /*pseudo-class selector*/
-li:first-child{
+section li:first-child{
    color: var(--col-pink-soft);
    font-weight: bold;
 }
@@ -277,3 +271,59 @@ hr{
 article h4{
    border-bottom: 2px solid var(--col-coral);
 }
+
+main{
+   padding-left: 10px;
+   padding-right: 10px;
+}
+
+/* 
+   RESPONSIVE BREAKPOINT RANGES (Widths)
+   
+   Small Mobile  :   0px   → 480px
+   Large Mobile  : 481px   → 600px
+   Tablet        : 601px   → 768px
+   Small Laptop  : 769px   → 1023px
+   Desktop       : 1024px  → 1279px
+   Wide Screens  : 1280px and above
+ 
+   Media queries allow CSS styles to change depending
+   on the screen size or device characteristics.
+    */
+
+
+/* Mobile Devices */
+@media screen and (max-width: 600px) {
+   .characters-grid{
+      grid-template-columns: 1fr;
+   }
+
+   nav ul{
+      flex-direction: column;
+      padding: 10px;
+   }
+}
+
+
+/* Large Mobile Devices 
+@media screen and (min-width: 481px) and (max-width: 600px) {
+
+}
+*/
+
+/* Tablets */
+@media screen and (min-width: 601px) and (max-width: 768px) {
+   
+}
+
+
+/* Small Laptops */
+@media screen and (min-width: 769px) and (max-width: 1023px) {}
+
+
+/* Desktop Screens */
+@media screen and (min-width: 1024px) and (max-width: 1279px) {}
+
+
+/* Wide Screens */
+@media screen and (min-width: 1280px) {}
