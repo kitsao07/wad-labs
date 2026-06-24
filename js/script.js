@@ -287,3 +287,53 @@ changeTextBtn.addEventListener('click',function(event){
     let demoText = document.querySelector("#demoText");
     demoText.textContent = "I have been changed coz you clicked";
 });
+
+//case2 - highlighting sections on click
+let highlightSectionBtn = document.querySelector("#highlightSectorBtn");
+let allSections = document.querySelectorAll("section");
+
+highlightSectionsBtn.addEventListener("click" , event =>{
+    //function body a.k.a what happens when the button is clicked
+    //console.log("highlight sections button clicked");
+    //console.log(allSections); //NodeList
+
+    allSections.forEach (section =>{
+        section.classList.toggle("section-highlight");
+    });
+
+});
+
+//case 3 - greetings
+let nameInput = document.querySelector("#nameInput");// textbox
+let nameOutput = document.querySelector("#nameOutput");// paragraph
+//when someone enters a name(input)
+nameInput.addEventListener("input" , event =>{
+    //console.log("typing....")
+    nameOutput.textContent = "Hello "+ nameInput.value + "!" ;
+
+});
+
+//case 4-character counter
+let commentInput=document.querySelector("#commentInput");//textArea
+let charCount=document.querySelector("#charCount");//paragraph
+
+commentInput.addEventListener("input",event=>{
+    let totalChars=commentInput.value.length;//number of characters typed into the texture
+    charCount.textContent="characters:"+totalChars;
+    //@Todo -modify this to count the number of words instead
+});
+//case 5 -keyboard event
+let keyOutput=document.querySelector("#keyOutput");//paragraph
+document.addEventListener("keydown",event => {
+    keyOutput.textContent="you pressed: "+event.key;
+});
+//case 6 -adding items to a list
+
+let wishListInput = document.querySelector("#wishlistInput");//textbox
+let addWishListButton=document.querySelector("#wishlistForm button");//add button
+let wishlistItems=document.querySelector("#wishlistItems");//unordered list(ul)
+
+addWishListButton.addEventListener("click",event =>{
+    event.preventDefault();//stop the form from being submitted
+    console.log("you typed"+ wishListInput.value);
+});
