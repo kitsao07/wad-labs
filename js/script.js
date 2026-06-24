@@ -105,3 +105,185 @@ console.log('The Triangle has an area of',
 
   let area3 = calculateArea(8,3);
  console.log("The area is",area3);
+
+ // JavaScript Arrays
+
+ //1. array definition
+ // ordered
+ // zero-indexed
+ //10- index 0, 25 - index 1, ....
+
+ const scores =[10,25,7,42,18];
+ //10
+scores[0];
+console.log(scores[0]); //10
+console.log(scores[3]); //42
+console.log(scores[4]); //18
+console.log(scores[1]); //25
+console.log(scores[2]); //7
+
+let governors = [
+    "Johnson Sakaja",
+    "Cecily Mbarire",
+    "Ann WAiguru",
+    "Anyang' Nyong`o"
+]; 
+
+console.log(scores[0]);
+console.log(scores[3]);
+
+//n-d arrays(2d)
+let senators = [
+    [1,"Mohammed Faki","ODM"],
+    [2,"Issa Juma","ODM"],
+    [3,"Edwin Sifuna","ODM"],
+
+];
+console.log(senators[1][1]);// Issa Juma
+console.log(senators[1][2]);// ODM
+// Print out Edwin Sifuna
+console.log(senators[2][1]); //Edwin Sifuna
+// 3d
+let sample_3d = [
+    ["one",
+        ["two"]
+    ],
+    ["three",
+        ["four"]
+    ],
+];
+ 
+// size or length of an array
+// Kenya has b senators
+console.log("Kenya has ",governors.length, "governors");
+
+// Kenya has c senators
+console.log("Kenya has ", senators.length,
+    "senators");
+
+//map
+let double_scores = scores.map(score => score * 2);
+console.log(double_scores);
+//filter (get scores_aboe_30);
+let score_above_30 =
+scores.filter(score => score > 30);
+console.log(score_above_30);
+
+//loop
+governors.forEach(function(governor){
+    console.log(governor); //names
+});
+
+senators.forEach(function(senator_array){
+    console.log(senator_array[1]); //names
+});
+
+//@TODOO : Objects
+let studentObject ={
+    name: "Frankline Masha" ,
+    "admission number": 1,
+    course: "BBIT",
+    group:"2B",
+    gender: "male",
+    fees_paid:true,
+    unit:"Web Application Development",
+    attendance: 20, //number of hours attended in the unit so far
+    updateAttendance: function(){
+        this.attendance = this.attendance + 1;
+
+    },
+    clubs: [
+        'sung','drama','aisec','mental health club'
+    ]
+
+}
+//access
+console.log(studentObject.name); // the dot notation
+console.log(studentObject["admission number"]); //square brackets
+console.log(studentObject["unit"]);
+//Error -> studentObject.admission number <- ERROR
+console.log(studentObject);
+
+//function call within an object
+studentObject.updateAttendance(); //addss 1 to the attendance property
+studentObject.updateAttendance(); //addss 1 to the attendance property
+studentObject.updateAttendance(); //addss 1 to the attendance property
+studentObject.updateAttendance(); //addss 1 to the attendance property
+console.log(studentObject.attendance);  //21
+
+//loop
+
+//keys of an object
+let studentObjectKeys = Object.keys(studentObject);
+
+//values of an object
+let studentObjectValues = Object.values(studentObject);
+
+//key and values of an object
+let studentObjectKV = Object.entries(studentObject);
+
+console.log(studentObjectKeys); //array of the keys
+console.log(studentObjectValues);//array of the values
+console.log(studentObjectKV); //array of the keys and values
+
+studentObjectKeys.forEach(function(key){
+    console.log(key); // name 1st run
+    //console.log(key); // admission number 2nd run
+    //console.log(key); // course 3rd run
+});
+
+studentObjectValues.forEach(function(values){
+    console.log(values);
+});
+
+studentObjectKV.forEach(function(kv){
+    console.log(kv);
+});
+
+//DOM(Document Object Model)
+
+console.log(document);
+console.log(typeof(document));
+
+//Accessing element from our page
+let heading = document.getElementById ('mainHeading');
+let form_row = document.getElementsByClassName("form-row");
+//modern
+
+let interactive_lab_section = document.querySelector("#interactive-lab");
+let form_row_v2 = document.querySelector(".form-row");
+let interactive_lab_paragraph = document.querySelector("#interactive-lab p");
+
+//querySelectorAll - returns all matching
+let sections = document.querySelectorAll('section');
+
+console.log("=== DOM Access things from the page==");
+console.log(heading);
+console.log(form_row);
+console.log(interactive_lab_paragraph);
+console.log(interactive_lab_paragraph.textContent);
+console.log(sections);
+
+console.log("===DOM Update 'things' on the page ==");
+interactive_lab_paragraph.textContent = "Text Changed!";
+
+let previewImage = document.querySelector("img");
+previewImage.setAttribute("tittle","New Image Title");
+console.log(previewImage);
+
+//we can change the css
+interactive_lab_paragraph.style.color = "green";
+
+
+console.log("===Handling event on our page===");
+// case1- click
+// 1a) get the element from our page via the dom(document)
+let changeTextBtn = document.querySelector("#changeTextBtn");
+// 1b)attach an eventlistener to the element a.k.a handle
+// the event
+changeTextBtn.addEventListener('click',function(event){
+    //1c do something
+    console.log("Someone clicked me!");
+    let demoText = document.querySelector("#demoText");
+    demoText.textContent = "I have been changed coz you clicked";
+});
